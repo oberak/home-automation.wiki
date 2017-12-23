@@ -4,6 +4,7 @@
 ## Components
 * Raspberry Pi 3 x 1
 * Mirco SD Card 8GB x 1
+* Power, Monitor, Keyboard, Mouse, WI-FI
 
 ## Install Raspbian(O/S)
 * Download : https://www.raspberrypi.org/downloads/
