@@ -1,3 +1,6 @@
-Welcome to the Home Automation wiki!
+# Welcome to the Home Automation wiki!
 
-** [[Setting up Raspberry PI 3]]
+***
+
+* [[Setting up development env]]
+* [[Setting up Raspberry PI 3]]
