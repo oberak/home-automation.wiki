@@ -4,8 +4,8 @@
 * Clone project
 
     d:\workspace\> `git clone https://github.com/oberak/home-automation.git`
-    d:\workspace\> `cd home-automation`
-    d:\workspace\home-automation\> `npm install`
+    d:\workspace\> `cd home-automation` 
+    d:\workspace\home-automation\> `npm install` 
 
 * Run web-server
 
