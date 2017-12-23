@@ -15,5 +15,5 @@
    * Members: Myat Thiri Win Ht,Phyo Pyae Sone
 
 # Supervisors
-* Mr Gilho Won
-* Sir U Naing Win Tun
+* Mr. Gilho Won
+* Sir. U Naing Win Tun
