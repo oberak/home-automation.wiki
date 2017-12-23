@@ -12,3 +12,5 @@
     d:\workspace\home-automation\> `npm run dev`  # for develop server
     d:\workspace\home-automation\> `npm start`  # for real server
 
+* Open [http:\\localhost:3000](http:\\localhost:3000)
+
