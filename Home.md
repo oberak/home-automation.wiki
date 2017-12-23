@@ -3,5 +3,5 @@
 ***
 * [[Description]]
 * [[About our team]]
-* [[Setting up development env]]
+* [[Setting up the development environment|Setting-up-the-dev.-env.]]
 * [[Setting up Raspberry PI 3]]
