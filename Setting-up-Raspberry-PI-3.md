@@ -1,5 +1,56 @@
 # Setting up Raspberry pi 3
 
 ***
+## Components
+* Raspberry Pi 3 x 1
+* Mirco SD Card 8GB x 1
 
-## Install O/S
+## Install Raspbian(O/S)
+* Download : https://www.raspberrypi.org/downloads/
+* Image writer download & install: https://etcher.io/
+  * Write Raspbian image to Micor SD Card using Image writer
+
+## Raspberry Pi config
+### Connect Wi-fi
+### Enable SSH
+```
+$ sudo raspi-config
+    >> Interfacing Options > SSH > Enable
+$ ifconfig # check IP address
+$ connect to pi@[your IP]   using default password "raspberry"
+```
+### Allow 80 port for Node.js
+```
+$ sudo setcap 'cap_net_bind_service=+ep' /usr/bin/nodejs
+```
+### Set root password
+```
+$ sudo passwd root
+  Input New Password: ptntu.org
+```
+
+## Install Ftp server
+```
+$ sudo apt-get install vsftpd
+$ sudo vi /etc/vsftpd.conf
+    write_enable=YES
+    local_umask=022
+    chroot_local_user=YES
+    chroot_list_enable=YES
+    chroot_list_file=/etc/vsftpd.chroot_list
+$ sudo vi /etc/vsftpd.chroot_list
+    pi
+$ sudo service vsftpd restart
+$ sudo systemctl enable vsftpd  # auto start
+```
+
+## Insatll Node.js
+```
+$ sudo apt-get upgrade
+$ sudo apt-get update
+$ sudo apt-get dist-upgrade
+$ sudo apt-get install npm
+$ sudo npm cache clean -f
+$ sudo npm install -g n
+$ sudo n stable
+```
