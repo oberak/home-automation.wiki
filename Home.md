@@ -7,3 +7,7 @@
 * [[Setting up the development environment|Setting-up-the-dev.-env.]]
 * [[Setting up Raspberry PI 3]]
 * [[Controlling GPIO ports using Node.js|Controlling GPIO ports]]
+
+## Links
+* [Electronic divices](http://www.greenelectronicstore.com/)
+* [GPIO Tutorial](https://www.w3schools.com/nodejs/nodejs_raspberrypi.asp)
