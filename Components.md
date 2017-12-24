@@ -16,10 +16,10 @@
 * 1 × DHT11 thermometer `for temp and humidity` (2,500 Ks)
 * 1 × MQ-2 Combustible gas sensor `for fire warning` (3,500 Ks)
 * 1 x IR flame sensor `for fire warning` (2,500 Ks)
-* 20 x 4Pin push button switches and caps
-* 1 x 2.54mm 10cm 40pin male to female jumper wire cable
-* 1 x 2.54mm 10cm 40pin male to male jumper wire cable
-* 1 x 2.54mm 10cm 40pin female to female jumper wire cable
+* 20 x 4Pin push button switches and caps (150 Ks)
+* 1 x 2.54mm 10cm 40pin male to female jumper wire cable (1,500 Ks)
+* 1 x 2.54mm 10cm 40pin male to male jumper wire cable (1,500 Ks)
+* 1 x 2.54mm 10cm 40pin female to female jumper wire cable (1,500 Ks)
 
 ### Not yet
 * 4 × Magnetic reed switches `for door and windows` (7,000 Ks)
