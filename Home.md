@@ -6,4 +6,4 @@
 * [[Components]]
 * [[Setting up the development environment|Setting-up-the-dev.-env.]]
 * [[Setting up Raspberry PI 3]]
-* [[Controlling GPIO ports using Node.js]]
+* [[Controlling GPIO ports using Node.js|Controlling GPIO ports]]
