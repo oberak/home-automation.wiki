@@ -11,13 +11,14 @@
 
 ### Other Electrical Components
 * 2 x The Breadboard
-
+* 1 x RFID-RC522 RFID reader `for door`
 * 2 × HC-SR501 PIR motion detector `for motion sensing in rooms, at the door`
 * 1 × DHT11 or DHT22 thermometer `for temp and humidity`
 * 1 × MQ-2 gas sensor 
 
 * 4 × Magnetic reed switches `for doors and windows`
 * 1 × ADS1015 or ADS1115 Analog to Digital converter
-
+* 1 x flame
+* 1 x Motor
 * ? x switch
 * ? x wire
