@@ -5,3 +5,6 @@
 
  #### Window System
    In these system, you can control your home's windows. If you forget to close your window when go out, you can close using our control system.
+
+ #### Door System 
+   In these system, your door is automatically open and close when stand up font the door because motion sensor setting up the upper of door. Motion sensor is connected with servo motor. So, When motion sensor is active, the door is automatically open and close. For security, motion sensor is almost inactive. Therefore, if you want to active motion, you can open door system in web server. Another way, you can enter manual with RFID reader.
