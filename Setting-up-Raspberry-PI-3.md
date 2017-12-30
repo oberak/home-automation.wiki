@@ -55,3 +55,13 @@ $ sudo npm cache clean -f
 $ sudo npm install -g n
 $ sudo n stable
 ```
+
+## Install BCM2835 library
+```
+$ wget http://www.airspayce.com/mikem/bcm2835/bcm2835-1.52.tar.gz
+$ tar xvfz bcm2835-1.52.tar.gz
+$ cd bcm2835-1.52
+$ ./configure
+$ make
+$ sudo make install
+```
