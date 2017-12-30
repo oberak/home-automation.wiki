@@ -25,8 +25,12 @@
 ### LED x 8
 * (+) - Q0 ~ Q7 (74HC595)
 * (-) - 1K Ohm - Ground
+
+## Breadboard
+![74hc595-shiftregister](https://user-images.githubusercontent.com/12992884/34454056-d85c6d1e-ed90-11e7-80f3-10df6e2e866d.png)
 ## Desc
 * Data Pin (DS): First data is sent bit by bit to this pin. To send 1, we pull-up the DATA pin high and to send 0 we will pull down DATA pin.
 * Clock Pin (SHCP): Every pulse at this pin forces the registers to take in one bit of data from DATA pin and store it.
 * Shift Output (STCP): After receiving 8 bits, we provide pulse this pin to see the output.
+
 
