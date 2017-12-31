@@ -11,18 +11,33 @@
 
 ### Other Electrical Components
 * 2 x 400-Point Breadboard (1,500 Ks) 
+* 1 x 830-Point Full Breadboard (2,500 Ks)
 * 1 x RFID-RC522 RFID reader `for user authentication` (5,000 Ks)
 * 2 × HC-SR501 PIR motion detector `for motion sensing in rooms, at the door` (2,000 Ks)
 * 1 × DHT11 thermometer `for temp and humidity` (2,500 Ks)
 * 1 × MQ-2 Combustible gas sensor `for fire warning` (3,500 Ks)
 * 1 x IR flame sensor `for fire warning` (2,500 Ks)
 * 1 x MG996R Servo Motor `for door open/close`
+* 1 x LCD1602 12x2 Line LCD Display(3.3V Yellow backlight) (5,700 Ks)
 * 20 x 4Pin push button switches and caps (150 Ks)
-* 1 x 2.54mm 10cm 40pin male to female jumper wire cable (1,500 Ks)
-* 1 x 2.54mm 10cm 40pin male to male jumper wire cable (1,500 Ks)
-* 1 x 2.54mm 10cm 40pin female to female jumper wire cable (1,500 Ks)
+* 1 × PCF8591 AD/DA converter `for MQ-2` (3,500 Ks) (or ADS1015 or ADS1115)
+* 1 x 74HC595 Serial In Parallel Out Shift Register (300 Ks) `for LEDs`
+* 4 × MC-38 Magnetic door window sensor `for door and windows` (1,800 Ks)
 
-### Not yet
-* 4 × Magnetic reed switches `for door and windows` (7,000 Ks)
-* 1 × ADS1015 or ADS1115 Analog to Digital converter `for MQ-2, 
-* LCD Display
+#### Wires (2.54mm 40pins jumper wire cable)
+* 1 x 10cm male to female (1,500 Ks)
+* 1 x 10cm male to male (1,500 Ks)
+* 1 x 10cm female to female (1,500 Ks)
+* 1 x 30cm male to female (1,800 Ks)
+* 1 x 30cm female to female (1,800 Ks)
+* 1 x 50cm male to male (3,000 Ks)
+
+### Resistors
+* 1 x 10PCS 68 Ohm Resistor (150 Ks)
+* 1 x 10PCS 220 Ohm Resistor (150 Ks)
+* 1 x 10PCS 1k Ohm Resistor (150 Ks)
+
+### ETC
+* 5mm RGB LED  (150 Ks)
+
+
