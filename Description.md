@@ -9,13 +9,13 @@
    In these system, your door is automatically open and close when stand up font the door because motion sensor setting up the upper of door. Motion sensor is connected with servo motor. So, When motion sensor is active, the door is automatically open and close. For security, motion sensor is almost inactive. Therefore, if you want to active motion, you can open door system in web server. Another way, you can enter manual with RFID reader.
 
  #### Humidity sensor
-    In these system, you can know your home temperature and humidity temperature.
+   In these system, you can know your home temperature and humidity temperature.
 
  #### CCTV
-     This system will show you who is stand up your door. You can know and access this CCTV anywhere.
+   This system will show you who is stand up your door. You can know and access this CCTV anywhere.
  
  #### Security system
-     When this system is on, someone in your home and other people(not your family) try to open your door with another RFID card alarm is ring up.
+   When this system is on, someone in your home and other people(not your family) try to open your door with another RFID card alarm is ring up.
 
  #### Alert System
-       This system is alarm you when sensor see the flame and smoke in your home. This system can also call fire alarm.
+   This system is alarm you when sensor see the flame and smoke in your home. This system can also call fire alarm.
