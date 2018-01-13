@@ -12,8 +12,8 @@
 * Run web-server
 
 ```
-  d:\workspace\home-automation\> npm run dev  # for develop server
-  d:\workspace\home-automation\> npm start  # for real server
+  d:\workspace\home-automation\> sudo npm run dev  # for develop server
+  d:\workspace\home-automation\> sudo npm start  # for real server
 ```
 
 * Open http://localhost:3000
