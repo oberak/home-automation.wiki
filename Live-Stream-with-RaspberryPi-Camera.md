@@ -15,9 +15,9 @@ $ sudo modprobe bcm2835-v4l2 # to load it and create /dev/video0
 ```
 $ sudo vi /etc/modules
 
-# Add this line (vi command: insert - i
+# Add this line (vi command: i)
 bcm2835-v4l2
-# esc -> :wq -> enter
+# vi command: esc -> :wq -> enter
 ```
 
 ## livecam source(file name: livecam.js)
