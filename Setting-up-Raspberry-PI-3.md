@@ -88,5 +88,5 @@ $ cd home-automation
 $ npm install
 
 # Run server
-$ npm start
+$ sudo npm start
 ```
