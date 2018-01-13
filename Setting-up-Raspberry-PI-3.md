@@ -65,3 +65,24 @@ $ ./configure
 $ make
 $ sudo make install
 ```
+
+## Install MongoDB
+```
+$ sudo apt-get update
+$ sudo apt-get upgrade
+$ sudo apt-get install mongodb-server
+
+# Run MongoDB
+$ sudo service mongod start
+```
+
+## Deploy home-automation
+```
+$ git clone https://github.com/oberak/home-automation.git
+
+$ cd home-automation
+$ npm install
+
+# Run server
+$ npm start
+```
