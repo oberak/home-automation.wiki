@@ -5,14 +5,43 @@ $ sudo raspi-config
 $ sudo reboot
 ```
 
-## Live Stream
+## Install gstreamer
 ```
 $ sudo apt-get uninstall gstreamer1.0
-$ raspivid -t 0 -w 800 -h 600 -fps 30 -hf -vf -b 50000000 -o - 
-  | gst-launch-1.0 -e -vvvv fdsrc ! h264parse ! rtph264pay pt=96 config-interval=5 
-  ! udpsink host=192.168.153.157 port=5000
-## check host ip
-
 $ sudo rpi-update # to make sure the v4L2 drive is available.
 $ sudo modprobe bcm2835-v4l2 # to load it and create /dev/video0
 ```
+## auto create /dev/video0
+```
+$ sudo vi /etc/modules
+
+# Add this line (vi command: insert - i
+bcm2835-v4l2
+# esc -> :wq -> enter
+```
+
+## livecam source(file name: livecam.js)
+```javascript
+var LiveCam = require('livecam');
+
+var webcam_server = new LiveCam
+({
+    // address and port of the webcam UI
+    'ui_addr' : '192.168.123.180', // your ip
+    'ui_port' : 8088,
+
+    'broadcast_addr' : '192.168.123.180', // your ip
+ 
+    'start' : function() {
+        console.log('WebCam server started!');
+    },
+});
+webcam_server.broadcast();
+```
+
+## Run & confirm
+```
+$ npm install livecam
+$ sudo node livecam
+```
+  * Confirm: http://192.168.123.180:8080  # yourIP:port
