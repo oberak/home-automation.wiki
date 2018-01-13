@@ -72,8 +72,12 @@ $ sudo apt-get update
 $ sudo apt-get upgrade
 $ sudo apt-get install mongodb-server
 
-# Run MongoDB
-$ sudo service mongod start
+# Check service
+$ sudo service --status-all
+
+# Run&stop MongoDB
+$ sudo service mongodb start
+$ sudo service mongodb stop
 ```
 
 ## Deploy home-automation
