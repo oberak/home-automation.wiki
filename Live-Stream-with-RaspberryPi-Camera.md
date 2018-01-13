@@ -35,6 +35,13 @@ var webcam_server = new LiveCam
     'start' : function() {
         console.log('WebCam server started!');
     },
+    'webcam' : {
+        //'grayscale' : true,
+        //'width' : 0,// 640, //1024,
+        //'height' : 0,//360,//768,
+        //'fake' : false,
+        'framerate' : 25
+    }
 });
 webcam_server.broadcast();
 ```
