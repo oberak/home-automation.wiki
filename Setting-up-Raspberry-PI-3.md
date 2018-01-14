@@ -38,7 +38,7 @@ $ vi /etc/dhcpcd.conf
 # insert this ( vi command: i )
 interface wlan0
 static ip_address=192.168.123.1/24
-static router=192.168.123.254
+static routers=192.168.123.254
 # web-server 192.168.123.1, stream-server: 192.168.123.2
 
 # write and quit ( :wq )
