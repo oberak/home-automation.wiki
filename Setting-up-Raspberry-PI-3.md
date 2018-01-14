@@ -87,6 +87,16 @@ $ git clone https://github.com/oberak/home-automation.git
 $ cd home-automation
 $ npm install
 
-# Run server
-$ sudo npm start
+# check ip & port
+./config.js
 ```
+
+## Run server
+```
+# web server
+$ sudo npm start
+
+# stream server with RFID
+$ sudo npm run stream
+```
+
