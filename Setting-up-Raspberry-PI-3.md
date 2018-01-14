@@ -81,7 +81,7 @@ $ make
 $ sudo make install
 ```
 
-## Install MongoDB
+## Install MongoDB (Only web-server)
 ```
 $ sudo apt-get update
 $ sudo apt-get upgrade
@@ -95,14 +95,14 @@ $ sudo service mongodb start
 $ sudo service mongodb stop
 ```
 
-## Enable camera (stream server)
+## Enable camera (only stream server)
 ```
 $ sudo raspi-config 
 >>>  Interfacing Options > Camera > Enable
 $ sudo reboot
 ```
 
-## Install Gstreamer (stream server)
+## Install Gstreamer (only stream server)
 ```
 $ sudo apt-get uninstall gstreamer1.0
 $ sudo rpi-update # to make sure the v4L2 drive is available.
