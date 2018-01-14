@@ -52,3 +52,9 @@ $ npm install livecam
 $ sudo node livecam
 ```
   * Confirm: http://192.168.123.180:8080  # yourIP:port
+
+## Insert in page
+```html
+<iframe src="http://192.168.123.157:8088/" frameborder="0" style="overflow: hidden; height: 100%;
+            width: 100%; position: absolute;" height="100%" width="100%"></iframe>
+```
