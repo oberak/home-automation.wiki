@@ -7,7 +7,7 @@ $ sudo reboot
 
 ## Install gstreamer
 ```
-$ sudo apt-get uninstall gstreamer1.0
+$ sudo apt-get install gstreamer1.0
 $ sudo rpi-update # to make sure the v4L2 drive is available.
 $ sudo modprobe bcm2835-v4l2 # to load it and create /dev/video0
 ```
