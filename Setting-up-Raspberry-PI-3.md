@@ -80,6 +80,28 @@ $ sudo service mongodb start
 $ sudo service mongodb stop
 ```
 
+## Enable camera (stream server)
+```
+$ sudo raspi-config 
+>>>  Interfacing Options > Camera > Enable
+$ sudo reboot
+```
+
+## Install Gstreamer (stream server)
+```
+$ sudo apt-get uninstall gstreamer1.0
+$ sudo rpi-update # to make sure the v4L2 drive is available.
+$ sudo modprobe bcm2835-v4l2 # to load it and create /dev/video0
+```
+## auto create /dev/video0
+```
+$ sudo vi /etc/modules
+
+# Add this line (vi command: i)
+bcm2835-v4l2
+# vi command: esc -> :wq -> enter
+```
+
 ## Deploy home-automation
 ```
 $ git clone https://github.com/oberak/home-automation.git
