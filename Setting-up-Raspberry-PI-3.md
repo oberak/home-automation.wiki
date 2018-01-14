@@ -110,7 +110,7 @@ sudo apt install libgstreamer-plugins-*1.0-dev
 $ sudo rpi-update # to make sure the v4L2 drive is available.
 $ sudo modprobe bcm2835-v4l2 # to load it and create /dev/video0
 ```
-## auto create /dev/video0
+## auto create /dev/video0 (only stream server)
 ```
 $ sudo vi /etc/modules
 
