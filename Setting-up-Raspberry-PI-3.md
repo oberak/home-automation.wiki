@@ -104,8 +104,9 @@ $ sudo reboot
 
 ## Install Gstreamer (only stream server)
 ```
-$ sudo apt-get install gstreamer1.0
-$ sudo apt-get install gstreamer-tools
+sudo apt install libgstreamer1.0-dev
+sudo apt install libgstreamer-plugins-*1.0-dev
+# cf: gstreamer1.0, gstreamer-tools
 $ sudo rpi-update # to make sure the v4L2 drive is available.
 $ sudo modprobe bcm2835-v4l2 # to load it and create /dev/video0
 ```
