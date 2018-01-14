@@ -7,6 +7,8 @@ $ sudo reboot
 
 ## Install gstreamer
 ```
+$ sudo apt-get update
+$ sudo apt-get dist-upgrade
 $ sudo apt-get install gstreamer1.0
 $ sudo apt-get install gstreamer-tools
 $ sudo rpi-update # to make sure the v4L2 drive is available.
