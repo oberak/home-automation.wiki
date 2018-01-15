@@ -62,8 +62,8 @@ $ sudo systemctl enable vsftpd  # auto start
 
 ## Insatll Node.js
 ```
-$ sudo apt-get upgrade
 $ sudo apt-get update
+$ sudo apt-get upgrade
 $ sudo apt-get dist-upgrade
 $ sudo apt-get install npm
 $ sudo npm cache clean -f
