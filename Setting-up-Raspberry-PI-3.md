@@ -100,6 +100,8 @@ $ sudo service mongodb stop
 $ sudo raspi-config 
 >>>  Interfacing Options > Camera > Enable
 $ sudo reboot
+# check camera
+$ raspistill -o sample.jpg
 ```
 
 ## Install Gstreamer (only stream server)
