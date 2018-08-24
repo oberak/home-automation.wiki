@@ -20,6 +20,12 @@ $ sudo raspi-config
 $ ifconfig # check IP address
 $ connect to pi@[your IP]   using default password "raspberry"
 ```
+### Cannot connect error
+```
+Go to terminal
+$ open.ssh
+If same ip address=> delete
+```
 ### Allow 80 port for Node.js
 ```
 $ sudo setcap 'cap_net_bind_service=+ep' /usr/bin/nodejs
