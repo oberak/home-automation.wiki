@@ -92,7 +92,6 @@ $ sudo make install
 $ sudo apt-get update
 $ sudo apt-get upgrade
 $ sudo apt-get install mongodb-server
-
 # Check service
 $ sudo service --status-all
 
@@ -100,7 +99,7 @@ $ sudo service --status-all
 $ sudo service mongodb start
 $ sudo service mongodb stop
 ```
-
+[MongoDB Server Version Compatibility](https://mongoosejs.com/docs/compatibility.html)
 ## Enable camera (only stream server)
 ```
 $ sudo raspi-config 
