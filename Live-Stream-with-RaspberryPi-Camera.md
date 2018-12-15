@@ -1,5 +1,5 @@
 ## Enable camera
-```
+
 $ sudo raspi-config 
 >>>  Interfacing Options > Camera > Enable
 $ sudo reboot
