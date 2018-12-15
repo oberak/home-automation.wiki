@@ -54,7 +54,7 @@ webcam_server.broadcast();
 $ npm install livecam
 $ sudo node livecam
 ```
-  * Confirm: http://192.168.123.180:8080  # yourIP:port
+* Confirm: http://192.168.123.180:8080  # yourIP:port
 
 ## Insert in page
 ```html
